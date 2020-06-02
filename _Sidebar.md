@@ -1,0 +1,1 @@
+![stayhuman](https://www.spearhead-home.com/frame/stayhuman_symbol.gif)
